@@ -2,12 +2,12 @@
 
 A generational 3D isometric action RPG. Found a bloodline, fight and loot, and pass part of each heir's strength to the next generation.
 
-Current build: **1.0.0-rc.38** (release candidate, not yet released).
+Current build: **1.0.0-rc.45** (release candidate, not yet released).
 
 ## Play
 
 * **Browser:** open `index.html` (single-file build).
-* **Windows:** download the portable `.exe` from the [v1.0.0-rc.38 release](../../releases/tag/v1.0.0-rc.38).
+* **Windows:** download the portable `.exe` from the [v1.0.0-rc.45 release](../../releases/tag/v1.0.0-rc.45).
 
 ## Notice
 
